@@ -254,7 +254,7 @@ This isn't legal advice. Several places regulate AI in hiring, including New Yor
 
 ## Send back your results (optional)
 
-When the role is filled or closed, ask the human if they want to tell me how it went. If they do, use the hire file to draft an email to maren@zozy.app with the subject "Hiring Kit results". They read it and send it.
+When the role is filled or closed, ask the human if they want to tell me how it went. If they do, use the hire file to draft an email to maren@dovs.ai with the subject "Hiring Kit results". They read it and send it.
 
 - Role, size, and how many people work at the company
 - How it ended: hired a person, gave the work to AI, or closed the role
